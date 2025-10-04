@@ -1,0 +1,79 @@
+/* reset padding, margin */
+body {
+  padding: 0 !important;
+  margin: 0 !important;
+}
+
+.red {
+  border: 1px solid red;
+}
+
+.green {
+  border: 1px solid green;
+}
+
+.banner {
+  height: 500px;
+  background: url("banner.jpg") center no-repeat;
+  padding: 20px;
+}
+.banner .about-signin {
+  height: 80px;
+  width: 100%;
+  text-align: right;
+}
+.banner .about-signin .about,
+.banner .about-signin .signin {
+  margin-top: 20px;
+  display: inline-block;
+  padding: 9px 15px;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.banner .about-signin .signin {
+  margin-right: 65px;
+  margin-left: 20px;
+  border: 2px solid green;
+  border-radius: 31px;
+}
+.banner .logo {
+  height: 100px;
+  background: url("hapoERP.png") center no-repeat;
+  margin-top: 20px;
+}
+.banner .text {
+  text-align: center;
+  margin-top: 20px;
+}
+.banner .text span {
+  color: green;
+}
+.banner .btn-start {
+  text-align: center;
+}
+.banner .btn-start button {
+  padding: 10px 15px;
+  border: 1px solid green;
+  border-radius: 31px;
+  margin-top: 25px;
+  cursor: pointer;
+}
+.banner .content-center .left,
+.banner .content-center .center,
+.banner .content-center .right {
+  display: inline-block;
+  width: 32%;
+  text-align: center;
+  margin-top: 20px;
+  margin-bottom: 20px;
+}
+.banner .content-center img {
+  width: 33px;
+  height: 33px;
+}
+.banner .content-center span {
+  color: red;
+  display: block;
+  font-size: 30px;
+  padding-top: 5px;
+}
